@@ -9,6 +9,8 @@ public class LinkedListMain {
        list.insertFirst(5);
        list.insertFirst(6);
        list.insertFirst(39);
+       list.insertFirst(55);
+       list.insertLast(66);
        
        list.display();
     }
